@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Typing Mario</title>
+  	<link rel="icon" type="image/x-icon" href="favicon.ico">
+	</head>
+
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<style>
+			body { font-family: Arial, Helvetica, sans-serif; margin:0; }
+		.topbar { background:#222; color:#fff; padding:10px 16px; display:flex; align-items:center; justify-content:space-between; }
+		.topbar a { color:#fff; text-decoration:none; background:#007acc; padding:8px 12px; border-radius:4px; }
+		.topbar h1 { margin:0; font-size:1rem; font-weight:600; }
+	</style>
+	<body>
+		<div class="topbar">
+		<h1>Typing Game con Mario :)</h1>
+		<a href="https://pacha2880.github.io/" rel="noopener">Volver a la página principal</a>
+		</div>
+		<table>
+			<tr>
+				<td>
+					<canvas id="gameCanvas"></canvas>
+				</td>
+				<td> <canvas id="scoreboard"></canvas></td>
+			</tr>
+		</table>
+	</body>
+
+	<script type="text/javascript" src="js/constants.js"></script>
+	<script type="text/javascript" src="js/classes.js"></script>
+	<script type="text/javascript" src="js/main.js"></script>
+</html>
